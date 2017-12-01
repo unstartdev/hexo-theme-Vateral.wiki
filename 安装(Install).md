@@ -1,9 +1,12 @@
 ## 下载
 点击该链接下载ZIP压缩包
+
 [Download](https://github.com/moumao/hexo-theme-Vateral/archive/master.zip)
 
 [Download(unstartdev_build)](https://github.com/unstartdev/hexo-theme-Vateral/archive/master.zip)
+
 Or
+
 从Release页面中下载
 
 ## 安装
