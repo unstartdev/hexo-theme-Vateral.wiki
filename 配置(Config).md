@@ -47,6 +47,12 @@ layout: about
 
 然后在文件内创建一个名为 index.md 的 Markdown 文件。
 
+Or
+
+```
+hexo new page
+```
+
 在 index.md 文件内写入如下内容即可。
 ```
 ---
